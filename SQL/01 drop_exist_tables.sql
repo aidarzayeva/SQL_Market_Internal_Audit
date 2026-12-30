@@ -1,0 +1,11 @@
+drop table stock_count;
+drop table work_shift;
+drop table inventory_movement;
+drop table return_request;
+drop table delivery;
+drop table order_item;
+drop table orders;
+drop table customer;
+drop table product;
+drop table employee;
+drop table warehouse;
