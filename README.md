@@ -54,8 +54,8 @@ Layihə beş əsas mərhələdən ibarətdir:
 ## Layihə faylları
 
 - **Aida Rzayeva Market project.sql** – 17 tapşırığın SQL sorğuları və araşdırmanın yekun hesabatı.
-- **Drop Exist Tables.sql** – Mövcud cədvəllərin silinməsi üçün SQL skripti.
-- **Generate Tables.sql** – Layihə üçün tələb olunan cədvəllərin yaradılması və məlumatların formalaşdırılması üçün SQL skripti.
+- **SQL/Drop Exist Tables.sql** – Mövcud cədvəllərin silinməsi üçün SQL skripti.
+- **SQL/Generate Tables.sql** – Layihə üçün tələb olunan cədvəllərin yaradılması və məlumatların formalaşdırılması üçün SQL skripti.
 
 ## Yekun nəticə
 
